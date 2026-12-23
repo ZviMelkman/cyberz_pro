@@ -1,1 +1,82 @@
-$(cat /tmp/index-new.html)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberZ | Safe AI Usage for Small Businesses</title>
+  <link rel="canonical" href="https://cyberz.pro/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --cyan: #00f0ff; --cyan-glow: rgba(0, 240, 255, 0.4); --cyan-dim: rgba(0, 240, 255, 0.1); --dark-bg: #0a0a0f; --card-bg: #12121a; --card-border: #1a1a25; --text-primary: #ffffff; --text-secondary: #8a8a9a; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Rajdhani', sans-serif; background: var(--dark-bg); color: var(--text-primary); line-height: 1.6; }
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 1rem 2rem; background: rgba(10, 10, 15, 0.8); backdrop-filter: blur(20px); border-bottom: 1px solid var(--card-border); }
+    .nav-content { max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+    .logo { height: 40px; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: var(--text-secondary); text-decoration: none; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; }
+    .nav-links a:hover { color: var(--cyan); }
+    .nav-cta { background: transparent; border: 1px solid var(--cyan); color: var(--cyan); padding: 0.6rem 1.5rem; text-decoration: none; text-transform: uppercase; }
+    .nav-cta:hover { background: var(--cyan); color: var(--dark-bg); }
+    .hero { min-height: 100vh; display: flex; align-items: center; padding: 8rem 2rem 4rem; }
+    .hero-content { max-width: 1400px; margin: 0 auto; width: 100%; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--cyan-dim); border: 1px solid rgba(0, 240, 255, 0.2); padding: 0.5rem 1rem; font-family: 'Space Mono', monospace; font-size: 0.8rem; color: var(--cyan); margin-bottom: 2rem; }
+    .hero h1 { font-family: 'Orbitron', sans-serif; font-size: clamp(2.5rem, 6vw, 5rem); font-weight: 800; line-height: 1.1; margin-bottom: 1.5rem; }
+    .hero h1 .highlight { color: var(--cyan); text-shadow: 0 0 40px var(--cyan-glow); }
+    .hero-subtitle { font-size: 1.4rem; color: var(--text-secondary); max-width: 700px; margin-bottom: 2.5rem; }
+    .hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn-primary { background: var(--cyan); color: var(--dark-bg); border: none; padding: 1rem 2.5rem; font-family: 'Rajdhani', sans-serif; font-size: 1.1rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; text-decoration: none; }
+    .btn-secondary { background: transparent; color: var(--text-primary); border: 1px solid var(--card-border); padding: 1rem 2.5rem; font-family: 'Rajdhani', sans-serif; font-size: 1.1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; text-decoration: none; }
+    .pillars { padding: 6rem 2rem; }
+    .section-header { text-align: center; max-width: 800px; margin: 0 auto 3rem; }
+    .section-tag { font-family: 'Space Mono', monospace; font-size: 0.85rem; color: var(--cyan); text-transform: uppercase; letter-spacing: 3px; margin-bottom: 1rem; }
+    .section-title { font-family: 'Orbitron', sans-serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; margin-bottom: 1rem; }
+    .pillars-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; max-width: 1200px; margin: 0 auto; }
+    .pillar-card { background: var(--card-bg); border: 1px solid var(--card-border); padding: 1.5rem; }
+    .pillar-card h3 { font-family: 'Orbitron', sans-serif; color: var(--cyan); margin-bottom: 0.5rem; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-content">
+      <a href="/"><img src="logo.png" alt="CyberZ" class="logo"></a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/products/">Products</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+      </ul>
+      <a href="/products/" class="nav-cta">Get the Kit</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge"><span>Practical guidance for owners and office managers</span></div>
+      <h1>USE AI TOOLS<br><span class="highlight">SAFELY</span></h1>
+      <p class="hero-subtitle">Plain-English guidance and simple working files for small businesses (5–100 people). Clear rules for ChatGPT, Copilot, Claude, and meeting tools — no security team required.</p>
+      <div class="hero-buttons">
+        <a href="/products/" class="btn-primary">Get the AI Policy Kit</a>
+        <a href="#pillars" class="btn-secondary">See the Five Pillars</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="pillars" id="pillars">
+    <div class="section-header">
+      <div class="section-tag">// The Only Topics We Cover</div>
+      <h2 class="section-title">Five Pillars of Safe AI Use</h2>
+    </div>
+    <div class="pillars-grid">
+      <div class="pillar-card"><h3>Acceptable Use</h3><p>Clear rules for what employees can do with AI tools.</p></div>
+      <div class="pillar-card"><h3>Shadow AI</h3><p>How unapproved tools appear and what to do about them.</p></div>
+      <div class="pillar-card"><h3>Data Leakage</h3><p>What not to paste into chatbots or meeting tools.</p></div>
+      <div class="pillar-card"><h3>Deepfakes & Impersonation</h3><p>Business risks from fake invoices, calls, and candidates.</p></div>
+      <div class="pillar-card"><h3>Simple Governance</h3><p>How a 20-person company stays on top of AI without bureaucracy.</p></div>
+    </div>
+  </section>
+</body>
+</html>
