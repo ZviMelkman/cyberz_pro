@@ -1,64 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | CyberZ</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root { --cyan: #00f0ff; --dark-bg: #0a0a0f; --card-bg: #12121a; --card-border: #1a1a25; --text-primary: #ffffff; --text-secondary: #8a8a9a; }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Rajdhani', sans-serif; background-color: var(--dark-bg); color: var(--text-primary); }
-        nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 1rem 2rem; background: rgba(10, 10, 15, 0.8); backdrop-filter: blur(20px); border-bottom: 1px solid var(--card-border); }
-        .nav-content { max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
-        .logo { height: 40px; }
-        .nav-links { display: flex; gap: 2rem; list-style: none; }
-        .nav-links a { color: var(--text-secondary); text-decoration: none; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; }
-        .nav-links a:hover, .nav-links a.active { color: var(--cyan); }
-        .nav-cta { background: transparent; border: 1px solid var(--cyan); color: var(--cyan); padding: 0.6rem 1.5rem; text-decoration: none; text-transform: uppercase; font-weight: 600; }
-        .nav-cta:hover { background: var(--cyan); color: var(--dark-bg); }
-        .hero { text-align: center; padding: 8rem 2rem 3rem; }
-        .hero h1 { font-family: 'Orbitron', sans-serif; font-size: 3rem; font-weight: 700; margin-bottom: 1rem; color: var(--cyan); }
-        .hero p { font-size: 1.3rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto; }
-        .contact-container { max-width: 800px; margin: 0 auto; padding: 3rem 2rem; }
-        .contact-card { background: var(--card-bg); border: 1px solid var(--card-border); padding: 2rem; text-align: center; margin-bottom: 2rem; }
-        .contact-card h3 { font-family: 'Orbitron', sans-serif; color: var(--cyan); margin-bottom: 0.5rem; }
-        .contact-card a { color: var(--cyan); text-decoration: none; }
-        footer { padding: 2rem; text-align: center; color: var(--text-secondary); border-top: 1px solid var(--card-border); }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | CyberZ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --cyan: #00f0ff; --dark-bg: #0a0a0f; --card-bg: #12121a; --card-border: #1a1a25; --text-primary: #ffffff; --text-secondary: #8a8a9a; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Rajdhani', sans-serif; background: var(--dark-bg); color: var(--text-primary); line-height: 1.6; }
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 1rem 2rem; background: rgba(10, 10, 15, 0.8); backdrop-filter: blur(20px); border-bottom: 1px solid var(--card-border); }
+    .nav-content { max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+    .logo { height: 40px; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: var(--text-secondary); text-decoration: none; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; }
+    .nav-links a:hover, .nav-links a.active { color: var(--cyan); }
+    .nav-cta { background: transparent; border: 1px solid var(--cyan); color: var(--cyan); padding: 0.6rem 1.5rem; text-decoration: none; text-transform: uppercase; font-weight: 600; }
+    .nav-cta:hover { background: var(--cyan); color: var(--dark-bg); }
+    .page { padding: 8rem 2rem 4rem; }
+    .page-content { max-width: 1400px; margin: 0 auto; }
+    .page-content h1 { font-family: 'Orbitron', sans-serif; font-size: clamp(2rem, 4vw, 3rem); color: var(--cyan); margin-bottom: 1rem; }
+    .page-content p { font-size: 1.15rem; color: var(--text-secondary); max-width: 800px; margin-bottom: 1.5rem; }
+    .contact-box { background: var(--card-bg); border: 1px solid var(--card-border); padding: 2rem; max-width: 500px; }
+    .contact-box h2 { font-family: 'Orbitron', sans-serif; color: var(--cyan); margin-bottom: 0.5rem; font-size: 1.2rem; }
+    .contact-box a { color: var(--cyan); text-decoration: none; font-size: 1.1rem; }
+  </style>
 </head>
 <body>
-    <nav>
-        <div class="nav-content">
-            <a href="/"><img src="/logo.png" alt="CyberZ" class="logo"></a>
-            <ul class="nav-links">
-                <li><a href="/">Home</a></li>
-                <li><a href="/products/">Products</a></li>
-                <li><a href="/blog/">Blog</a></li>
-                <li><a href="/about.html">About</a></li>
-                <li><a href="/contact.html" class="active">Contact</a></li>
-            </ul>
-            <a href="/products/" class="nav-cta">Get the Kit</a>
-        </div>
-    </nav>
-
-    <section class="hero">
-        <h1>GET IN TOUCH</h1>
-        <p>Questions about the AI Acceptable Use Policy Kit or safe AI usage for your team?</p>
-    </section>
-
-    <div class="contact-container">
-        <div class="contact-card">
-            <h3>EMAIL</h3>
-            <p>General inquiries</p>
-            <a href="mailto:support@cyberz.pro">support@cyberz.pro</a>
-        </div>
+  <nav>
+    <div class="nav-content">
+      <a href="/"><img src="/logo.png" alt="CyberZ" class="logo"></a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/products/">Products</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html" class="active">Contact</a></li>
+      </ul>
+      <a href="/products/" class="nav-cta">Get the Kit</a>
     </div>
+  </nav>
 
-    <footer>
-        <p>&copy; 2026 CyberZ. Safe AI usage for small businesses.</p>
-    </footer>
+  <div class="page">
+    <div class="page-content">
+      <h1>GET IN TOUCH</h1>
+      <p>Questions about the AI Acceptable Use Policy Kit or safe AI usage for your team?</p>
+      <div class="contact-box">
+        <h2>EMAIL</h2>
+        <a href="mailto:support@cyberz.pro">support@cyberz.pro</a>
+      </div>
+    </div>
+  </div>
 </body>
 </html>
