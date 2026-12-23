@@ -8,17 +8,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
-        :root {
-            --cyan: #00f0ff;
-            --cyan-dim: #00f0ff80;
-            --dark-bg: #0a0a0f;
-            --card-bg: #12121a;
-            --card-border: #1a1a2e;
-            --text-primary: #ffffff;
-            --text-secondary: #a0a0b0;
-        }
+        :root { --cyan: #00f0ff; --dark-bg: #0a0a0f; --card-bg: #12121a; --card-border: #1a1a25; --text-primary: #ffffff; --text-secondary: #8a8a9a; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Rajdhani', sans-serif; background-color: var(--dark-bg); color: var(--text-primary); min-height: 100vh; }
+        body { font-family: 'Rajdhani', sans-serif; background-color: var(--dark-bg); color: var(--text-primary); }
         nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 1rem 2rem; background: rgba(10, 10, 15, 0.8); backdrop-filter: blur(20px); border-bottom: 1px solid var(--card-border); }
         .nav-content { max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
         .logo { height: 40px; }
@@ -27,16 +19,16 @@
         .nav-links a:hover, .nav-links a.active { color: var(--cyan); }
         .nav-cta { background: transparent; border: 1px solid var(--cyan); color: var(--cyan); padding: 0.6rem 1.5rem; text-decoration: none; text-transform: uppercase; font-weight: 600; }
         .nav-cta:hover { background: var(--cyan); color: var(--dark-bg); }
-        .hero { text-align: center; padding: 8rem 5% 3rem; border-bottom: 1px solid var(--card-border); }
+        .hero { text-align: center; padding: 8rem 2rem 3rem; }
         .hero h1 { font-family: 'Orbitron', sans-serif; font-size: 3rem; font-weight: 700; margin-bottom: 1rem; color: var(--cyan); }
         .hero p { font-size: 1.3rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto; }
-        .content-container { max-width: 900px; margin: 0 auto; padding: 3rem 5%; }
+        .content-container { max-width: 900px; margin: 0 auto; padding: 3rem 2rem; }
         .content-section { margin-bottom: 3rem; }
         .content-section h2 { font-family: 'Orbitron', sans-serif; font-size: 1.8rem; font-weight: 600; margin-bottom: 1.5rem; color: var(--cyan); }
         .content-section p { font-size: 1.15rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem; }
         .mission-box { background: var(--card-bg); border: 1px solid var(--card-border); border-left: 4px solid var(--cyan); padding: 2rem; margin: 2rem 0; }
         .mission-box p { font-size: 1.2rem; font-style: italic; color: var(--text-primary); margin: 0; }
-        footer { padding: 2rem 5%; text-align: center; border-top: 1px solid var(--card-border); color: var(--text-secondary); }
+        footer { padding: 2rem; text-align: center; color: var(--text-secondary); border-top: 1px solid var(--card-border); }
     </style>
 </head>
 <body>
