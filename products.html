@@ -6,30 +6,30 @@ description: "Simple working files for small businesses: the AI Acceptable Use P
 ---
 
 <style>
-  .products-page { position: relative; z-index: 1; max-width: 1400px; margin: 0 auto; padding: 80px 24px 60px; }
-  .products-header { text-align: center; margin-bottom: 14px; }
-  .products-header .tag { font-family: 'Space Mono', monospace; font-size: 11px; color: var(--cyan); letter-spacing: .1em; display: block; margin-bottom: 8px; }
-  .products-header h1 { font-family: 'Orbitron', sans-serif; font-weight: 800; font-size: clamp(20px, 3vw, 32px); color: #fff; margin-bottom: 12px; }
-  .products-header p { font-size: 15px; color: var(--text-secondary); max-width: 640px; margin: 0 auto; line-height: 1.6; }
-  .products-group { margin-top: 56px; }
-  .products-group-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; padding-bottom: 10px; margin-bottom: 24px; border-bottom: 1px solid var(--card-border); }
-  .products-group-head h2 { font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 16px; color: #fff; margin: 0; }
-  .products-group-head span { font-family: 'Space Mono', monospace; font-size: 11px; color: var(--text-secondary); }
-  .pd-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
-  .pd-card { display: flex; flex-direction: column; background: var(--card-bg); border: 1px solid var(--card-border); border-top: 3px solid var(--cyan); padding: 1.35rem; transition: all .3s ease; }
-  .pd-card:hover { border-color: var(--cyan); transform: translateY(-3px); box-shadow: 0 15px 40px rgba(0,240,255,.12); }
-  .pd-kicker { font-family: 'Space Mono', monospace; font-size: .62rem; color: var(--cyan); letter-spacing: .08em; text-transform: uppercase; margin-bottom: .5rem; }
-  .pd-title { font-family: 'Orbitron', sans-serif; font-size: .92rem; font-weight: 600; margin: 0 0 .5rem; line-height: 1.35; color: #fff; }
-  .pd-desc { color: #c9c9d2; font-size: .98rem; line-height: 1.6; margin-bottom: 1rem; flex: 1; }
+  .products-page { position: relative; z-index: 1; max-width: 1100px; margin: 0 auto; padding: 100px 24px 80px; }
+  .products-header { text-align: center; margin-bottom: 48px; }
+  .products-header .tag { font-family: 'Space Mono', monospace; font-size: 13px; color: var(--cyan); letter-spacing: .12em; display: block; margin-bottom: 12px; }
+  .products-header h1 { font-family: 'Orbitron', sans-serif; font-weight: 800; font-size: clamp(32px, 5vw, 48px); color: #fff; margin-bottom: 16px; }
+  .products-header p { font-size: 18px; color: var(--text-secondary); max-width: 720px; margin: 0 auto; line-height: 1.6; }
+  .pd-card { background: var(--card-bg); border: 1px solid var(--card-border); border-top: 4px solid var(--cyan); padding: 2.5rem; margin-bottom: 48px; }
+  .pd-kicker { font-family: 'Space Mono', monospace; font-size: .75rem; color: var(--cyan); letter-spacing: .1em; text-transform: uppercase; margin-bottom: .75rem; }
+  .pd-title { font-family: 'Orbitron', sans-serif; font-size: 1.6rem; font-weight: 600; margin: 0 0 1rem; color: #fff; }
+  .pd-desc { color: #c9c9d2; font-size: 1.1rem; line-height: 1.7; margin-bottom: 1.5rem; }
   .pd-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-  .pd-price { font-family: 'Space Mono', monospace; font-size: 1rem; color: #fff; }
-  .pd-buy { font-family: 'Space Mono', monospace; font-size: .78rem; color: var(--cyan); background: transparent; border: 1px solid var(--cyan); padding: .5rem .9rem; text-decoration: none; font-weight: 700; }
+  .pd-price { font-family: 'Space Mono', monospace; font-size: 1.5rem; color: #fff; }
+  .pd-buy { font-family: 'Space Mono', monospace; font-size: 1rem; color: var(--cyan); background: transparent; border: 1px solid var(--cyan); padding: .75rem 1.5rem; text-decoration: none; font-weight: 700; }
   .pd-buy:hover { background: var(--cyan); color: #0a0a0f; }
-  .pd-foot { margin-top: 64px; text-align: center; border-top: 1px solid var(--card-border); padding-top: 32px; }
-  .pd-foot p { font-size: 14px; color: var(--text-secondary); margin: 0 0 14px; }
-  .pd-foot a { color: var(--cyan); text-decoration: none; font-family: 'Space Mono', monospace; font-size: 13px; }
+  .whats-inside { margin-bottom: 48px; }
+  .whats-inside h2 { font-family: 'Orbitron', sans-serif; font-size: 1.4rem; color: #fff; margin-bottom: 1.5rem; }
+  .inside-list { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+  .inside-item { background: var(--card-bg); border: 1px solid var(--card-border); padding: 1.25rem; }
+  .inside-item h3 { font-family: 'Orbitron', sans-serif; font-size: .95rem; color: var(--cyan); margin-bottom: .5rem; }
+  .inside-item p { color: #c9c9d2; font-size: .95rem; line-height: 1.5; margin: 0; }
+  .pd-foot { text-align: center; border-top: 1px solid var(--card-border); padding-top: 32px; }
+  .pd-foot p { font-size: 16px; color: var(--text-secondary); margin: 0 0 14px; }
+  .pd-foot a { color: var(--cyan); text-decoration: none; font-family: 'Space Mono', monospace; font-size: 14px; }
   .pd-foot a:hover { text-decoration: underline; }
-  @media(max-width:560px) { .products-page { padding: 24px 16px 40px; } .pd-grid { grid-template-columns: 1fr; } }
+  @media(max-width:700px) { .inside-list { grid-template-columns: 1fr; } .products-page { padding: 80px 16px 40px; } }
 </style>
 
 <div class="products-page">
@@ -37,23 +37,35 @@ description: "Simple working files for small businesses: the AI Acceptable Use P
   <div class="products-header">
     <span class="tag">// PRIMARY OFFER</span>
     <h1>AI Acceptable Use Policy Kit</h1>
-    <p>Plain-English policy and supporting files so a 20-person company can set clear rules for ChatGPT, Copilot, Claude, and meeting tools. Written for owners and office managers with no security team. Instant download via Payhip.</p>
+    <p>Plain-English policy and supporting files so a 20-person company can set clear rules for ChatGPT, Copilot, Claude, and meeting tools. Written for owners and office managers with no security team.</p>
   </div>
 
-  <div class="products-group">
-    <div class="products-group-head">
-      <h2>AI Acceptable Use Policy Kit</h2>
-      <span>The policy, approved-tools register, and incident language</span>
-    </div>
-    <div class="pd-grid">
+  <div class="pd-card">
+    <div class="pd-kicker">Word + supporting files</div>
+    <h2 class="pd-title">AI Acceptable Use Policy Kit</h2>
+    <p class="pd-desc">The policy, the approved-tools register, and the incident-reporting language, written so a 20-person shop can adopt it in one working session. Covers chat, meeting and recording tools, vendors and subprocessors. Instant download via Payhip.</p>
+    <div class="pd-row"><span class="pd-price">$47</span><a class="pd-buy" href="https://payhip.com/b/AKSw2">Buy on Payhip</a></div>
+  </div>
 
-      <div class="pd-card">
-        <div class="pd-kicker">Word</div>
-        <h3 class="pd-title">AI Acceptable Use Policy Kit</h3>
-        <p class="pd-desc">The policy, the approved-tools register and the incident-reporting language, written so a 20-person shop can adopt it in one working session. Covers chat, meeting and recording tools, vendors and subprocessors.</p>
-        <div class="pd-row"><span class="pd-price">$47</span><a class="pd-buy" href="https://payhip.com/b/AKSw2">Buy on Payhip</a></div>
+  <div class="whats-inside">
+    <h2>What's Inside</h2>
+    <div class="inside-list">
+      <div class="inside-item">
+        <h3>The Policy</h3>
+        <p>Short, plain-English rules for what is allowed and what is not. Written so non-technical owners can adopt it without a lawyer.</p>
       </div>
-
+      <div class="inside-item">
+        <h3>Approved Tools Register</h3>
+        <p>Simple list of which tools are okay to use and which ones need approval first.</p>
+      </div>
+      <div class="inside-item">
+        <h3>Incident Language</h3>
+        <p>What to do and who to tell if someone pastes sensitive data into a free tool or something goes wrong.</p>
+      </div>
+      <div class="inside-item">
+        <h3>One Working Session</h3>
+        <p>Designed so a 20-person company can review and adopt the whole kit in a single meeting.</p>
+      </div>
     </div>
   </div>
 
